@@ -13,9 +13,11 @@ Calculadora web simples e funcional, feita com HTML, CSS e JavaScript puro — s
 
 ## Como usar
 
-Abra o `index.html` no navegador. Só isso.
+Acesse online: **https://artur-constantino.github.io/Calculadora/**
 
-Ou, se preferir servir localmente:
+Ou localmente: abra o `index.html` no navegador. Só isso.
+
+Ou, se preferir servir localmente com Python:
 
 ```bash
 python -m http.server 8000
@@ -41,14 +43,3 @@ python -m http.server 8000
 3. A calculadora fica disponível em `https://<usuario>.github.io/<repositorio>/`.
 
 ## Estrutura
-
-```
-.
-├── index.html   # marcação e teclado
-├── style.css    # tema escuro e grid de botões
-└── script.js    # lógica da calculadora
-```
-
-## Licença
-
-MIT
