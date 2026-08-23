@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #121212;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  padding: 16px;
+}
+
+.calculadora {
+  width: 100%;
+  max-width: 340px;
+  background: #1e1e1e;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.visor {
+  text-align: right;
+  padding: 16px 10px 24px;
+  color: #fff;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.historico {
+  min-height: 20px;
+  font-size: 0.95rem;
+  color: #888;
+}
+
+.resultado {
+  font-size: 2.6rem;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.tecla {
+  border: none;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  font-size: 1.3rem;
+  color: #fff;
+  background: #333;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.05s ease;
+}
+
+.tecla:hover {
+  filter: brightness(1.15);
+}
+
+.tecla:active {
+  transform: scale(0.95);
+}
+
+.tecla.funcao {
+  background: #a5a5a5;
+  color: #1e1e1e;
+}
+
+.tecla.operador {
+  background: #ff9f0a;
+  font-size: 1.6rem;
+}
+
+.tecla.igual {
+  background: #ff9f0a;
+}
